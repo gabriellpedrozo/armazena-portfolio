@@ -40,6 +40,10 @@ no diretório `assets/`.
 - Demonstrar a utilização responsável de
   inteligência artificial.
 
+## Documentos disponíveis
+
+- [Privacidade, segurança e publicação](overview/privacy-and-publication.md)
+
 ## Situação atual
 
 O projeto encontra-se na etapa inicial

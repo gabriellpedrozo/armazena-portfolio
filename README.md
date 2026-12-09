@@ -111,6 +111,9 @@ do cliente será divulgado neste repositório.
 As demonstrações públicas utilizarão exclusivamente
 dados fictícios.
 
+Para mais informações, consulte as
+[diretrizes de privacidade e publicação](docs/overview/privacy-and-publication.md).
+
 ## Desenvolvedor
 
 **Gabriel Pedrozo Ribeiro**
