@@ -44,6 +44,7 @@ no diretório `assets/`.
 
 - [Visão geral do projeto](overview/project-overview.md)
 - [Privacidade, segurança e publicação](overview/privacy-and-publication.md)
+- [Metodologia de desenvolvimento](overview/development-methodology.md)
 
 ## Situação atual
 

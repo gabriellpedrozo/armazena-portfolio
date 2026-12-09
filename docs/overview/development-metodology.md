@@ -1,0 +1,121 @@
+
+# Metodologia de desenvolvimento — Armazena
+
+## Objetivo
+
+Organizar o desenvolvimento do Armazena
+seguindo práticas de engenharia de software,
+documentação contínua e controle de qualidade.
+
+## Engenharia de requisitos
+
+As necessidades identificadas serão registradas
+e transformadas em requisitos verificáveis.
+
+O processo prevê a documentação de:
+
+- Requisitos funcionais.
+- Requisitos não funcionais.
+- Regras de negócio.
+- Critérios de aceitação.
+- Dependências e restrições.
+
+## Decisões arquiteturais
+
+As decisões técnicas relevantes serão registradas
+por meio de Architecture Decision Records (ADRs).
+
+Os registros deverão apresentar:
+
+- Contexto.
+- Alternativas avaliadas.
+- Justificativa da decisão.
+- Consequências e limitações.
+- Estratégias de validação.
+
+## Rastreabilidade
+
+O projeto prevê relacionar necessidades,
+requisitos, tarefas de desenvolvimento
+e casos de teste.
+
+O objetivo é facilitar a compreensão da origem
+e da finalidade das funcionalidades.
+
+## Controle de versões
+
+O projeto utiliza Git e GitHub para registrar
+e organizar as alterações realizadas.
+
+O fluxo adotado inclui:
+
+- Criação de branches.
+- Commits com mensagens descritivas.
+- Pull requests.
+- Autorrevisão das alterações.
+- Integração à branch principal.
+
+## Qualidade de software
+
+Os testes serão planejados e documentados
+conforme a evolução dos requisitos
+e das funcionalidades.
+
+A documentação distinguirá testes planejados
+de testes efetivamente executados.
+
+## Controle de mudanças
+
+Novas solicitações serão avaliadas considerando
+necessidade, complexidade, impacto e viabilidade.
+
+Alterações não serão apresentadas como
+aprovadas sem a confirmação correspondente.
+
+## Diário de desenvolvimento
+
+A evolução profissional será registrada
+por meio de relatórios periódicos contendo:
+
+- Atividades realizadas.
+- Conhecimentos adquiridos.
+- Dificuldades encontradas.
+- Soluções aplicadas.
+- Decisões técnicas.
+- Evidências de desenvolvimento.
+- Utilização de inteligência artificial.
+
+## Participação do desenvolvedor
+
+O desenvolvedor participa da organização,
+execução, revisão e validação das atividades.
+
+Ferramentas de inteligência artificial são
+utilizadas como apoio à orientação técnica
+e à elaboração da documentação.
+
+O objetivo é desenvolver autonomia técnica
+e capacidade de manutenção da solução.
+
+## Situação atual
+
+A estrutura documental, o fluxo de versionamento
+e os modelos internos de documentação foram
+estabelecidos na fase inicial do projeto.
+
+A aplicação dos modelos acompanhará
+o desenvolvimento das funcionalidades.
+
+A existência desses modelos não representa
+a implementação ou validação do sistema.
+
+## Confidencialidade
+
+A documentação pública respeita as
+[diretrizes de privacidade e publicação](privacy-and-publication.md).
+
+---
+
+Gabriel Pedrozo Ribeiro
+
+Projeto Armazena — Dezembro de 2026.
