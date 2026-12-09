@@ -103,9 +103,12 @@ Ao longo do projeto, serão publicados:
 O código-fonte completo é mantido separadamente em um
 repositório privado.
 
-
 Acesse a [documentação do projeto](docs/README.md)
 para acompanhar sua organização e evolução.
+
+Acompanhe também o
+[diário de desenvolvimento](docs/development-log/README.md)
+para conhecer a evolução técnica do projeto.
 
 ## Privacidade e confidencialidade
 
