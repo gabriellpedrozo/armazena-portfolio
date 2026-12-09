@@ -42,6 +42,7 @@ no diretório `assets/`.
 
 ## Documentos disponíveis
 
+- [Visão geral do projeto](overview/project-overview.md)
 - [Privacidade, segurança e publicação](overview/privacy-and-publication.md)
 
 ## Situação atual

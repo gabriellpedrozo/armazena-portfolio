@@ -103,6 +103,10 @@ Ao longo do projeto, serão publicados:
 O código-fonte completo é mantido separadamente em um
 repositório privado.
 
+
+Acesse a [documentação do projeto](docs/README.md)
+para acompanhar sua organização e evolução.
+
 ## Privacidade e confidencialidade
 
 Nenhum dado pessoal, financeiro ou comercial confidencial
