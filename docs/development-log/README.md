@@ -25,3 +25,7 @@ com funcionalidades já implementadas.
 
 Para mais informações, consulte as
 [diretrizes de privacidade e publicação](../overview/privacy-and-publication.md).
+
+## Fundação técnica — M03
+
+- [23/12/2026 — Fundação técnica, testes e integração contínua](2026-12-23.md)
