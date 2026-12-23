@@ -1,5 +1,3 @@
-# armazena-portfolio
-Documentação pública, evolução técnica e portfólio profissional do Armazena — Sistema Integrado de Gestão Comercial.
 
 
 # Armazena
@@ -8,7 +6,7 @@ Documentação pública, evolução técnica e portfólio profissional do Armaze
 
 > Seu comércio, sob controle.
 
-![Status](https://img.shields.io/badge/Status-Planejamento-orange)
+![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-blue)
 ![Tipo](https://img.shields.io/badge/Projeto-Engenharia%20de%20Software-blue)
 
 ## Sobre o projeto
@@ -27,12 +25,18 @@ conhecimentos adquiridos no curso de Sistemas de Informação.
 
 ## Status atual
 
-**Em fase inicial de planejamento e documentação.**
+**Em desenvolvimento — fundação técnica concluída.**
 
-Início do projeto: 08 de dezembro de 2026.
+Início: 08 de dezembro de 2026.
 
-As funcionalidades, tecnologias e decisões arquiteturais
-serão documentadas conforme a evolução do desenvolvimento.
+O projeto concluiu as etapas iniciais de requisitos,
+arquitetura e fundação técnica. A aplicação já possui
+ambiente Django/PostgreSQL, autenticação básica,
+testes automatizados e integração contínua.
+
+As funcionalidades comerciais ainda serão desenvolvidas.
+
+**[Conheça os resultados técnicos do M03](docs/engineering/m03-fundacao-tecnica.md)**
 
 ## Objetivos do sistema
 
@@ -43,24 +47,29 @@ serão documentadas conforme a evolução do desenvolvimento.
 - Apoiar o controle administrativo e financeiro.
 - Priorizar segurança e facilidade de utilização.
 
-## Roadmap inicial
+## Roadmap
 
-| Etapa | Situação |
-|---|---|
-| Organização e documentação inicial | Em andamento |
-| Levantamento de requisitos | Planejado |
-| Definição das tecnologias | Planejado |
-| Arquitetura e modelagem de dados | Planejado |
-| Desenvolvimento do protótipo | Planejado |
-| Desenvolvimento dos módulos | Planejado |
-| Testes e validação | Planejado |
-| Implantação piloto | Planejado |
+| Marco | Etapa | Situação |
+| --- | --- | --- |
+| M01 | Organização e planejamento inicial | Concluído |
+| M02 | Engenharia de requisitos | Documentação inicial concluída; validação final com cliente pendente |
+| M03 | Fundação técnica | Concluído |
+| Próxima etapa | Preparação para desenvolvimento assistido por IA | A iniciar |
+| M04 | Primeiro módulo comercial | Planejamento pendente |
+| Futuro | Integrações, testes operacionais e implantação | Planejado |
 
 ## Tecnologias
 
-A stack tecnológica será apresentada após a análise
-dos requisitos e a definição das ferramentas adequadas
-ao projeto.
+| Área | Tecnologias |
+| --- | --- |
+| Backend | Python, Django |
+| Banco de dados | PostgreSQL |
+| Ambiente | Docker Compose |
+| Qualidade | Ruff, testes Django, pip-audit |
+| Versionamento e CI | Git, GitHub, GitHub Actions |
+
+A interface comercial e a infraestrutura de produção
+serão desenvolvidas e validadas progressivamente.
 
 ## Objetivos de aprendizado
 

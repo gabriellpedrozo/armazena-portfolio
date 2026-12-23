@@ -71,8 +71,8 @@ A documentação pública segue alguns princípios:
 
 ## Situação atual
 
-O projeto permanece em fase de planejamento,
-engenharia de requisitos e definição arquitetural.
+O projeto concluiu sua fundação técnica inicial e
+avança para o desenvolvimento funcional incremental.
 
 Já foram estabelecidas direções tecnológicas iniciais,
 incluindo arquitetura, backend, banco de dados,
@@ -118,3 +118,9 @@ permanecem sob responsabilidade do desenvolvedor.
 Gabriel Pedrozo Ribeiro
 
 Sistemas de Informação — UFLA.
+## Fundação técnica
+
+- [M03 — Fundação Técnica: implementação, testes e aprendizados](engineering/m03-fundacao-tecnica.md)
+
+A fundação inicial foi concluída em dezembro de 2026.
+As funcionalidades comerciais continuam em desenvolvimento.
