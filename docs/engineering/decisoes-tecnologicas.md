@@ -31,6 +31,29 @@ Ele não representa um sistema já concluído, uma infraestrutura já validada o
 
 > **Nota de contexto:** algumas decisões descritas como pendentes evoluíram depois deste registro, como o modelo personalizado de usuário e os primeiros testes de persistência e restauração. A situação após a entrega inicial da fundação está em [M03 — Fundação Técnica](m03-fundacao-tecnica.md).
 
+## Evolução das decisões — Dezembro de 2026
+
+Situação em 29/12/2026. As seções numeradas a seguir preservam o
+registro original. **Implementado:** em uso na fundação.
+**Selecionado:** escolhido, ainda não aplicado. **Planejado:**
+previsto, sem definição completa. **Pendente de validação:**
+depende de protótipo ou teste.
+
+| Tema | Direção inicial | Situação atual |
+| --- | --- | --- |
+| Django | Selecionado para o backend | Implementado na [fundação técnica](m03-fundacao-tecnica.md) |
+| PostgreSQL | Banco principal | Implementado na [fundação técnica](m03-fundacao-tecnica.md); concorrência pendente de validação |
+| Modelo personalizado de usuário | Em avaliação | [Implementado](m03-fundacao-tecnica.md) antes das migrações |
+| Docker Compose | Tecnologia candidata | [Implementado em desenvolvimento](m03-fundacao-tecnica.md); produção pendente de validação |
+| Segurança Docker | Não detalhada | [Implementada em desenvolvimento](../security/docker-hardening.md) |
+| Testes automatizados | Testes desde o início | [Implementados os iniciais](m03-fundacao-tecnica.md); testes de fluxos críticos planejados |
+| Ruff | Em consideração | [Implementado](m03-fundacao-tecnica.md) |
+| GitHub Actions | Em consideração | [Implementado](m03-fundacao-tecnica.md), sem deploy automático |
+| pip-audit | Em consideração | [Implementado](m03-fundacao-tecnica.md) |
+| Interface comercial | Django Templates, Bootstrap e JavaScript simples | [Selecionada](../architecture/architecture-overview.md), não implementada; HTMX pendente de validação |
+| Infraestrutura de produção | Servidor local com Linux | Linux [selecionado como direção inicial](../architecture/architecture-overview.md); infraestrutura definitiva pendente de validação |
+| Operação sem internet | Núcleo operacional local | Núcleo [selecionado](../architecture/architecture-overview.md); funcionamento pendente de validação |
+
 ---
 
 # 1. Como conduzi as decisões

@@ -58,6 +58,21 @@ Detalhes, resultados e limitações:
 
 ## Arquitetura e tecnologias
 
+**Arquitetura proposta** — a fundação Django e PostgreSQL existe;
+os módulos comerciais e a operação sem internet ainda não.
+
+```mermaid
+flowchart TB
+    USUARIO(["Usuário"]) --> NAVEGADOR["Navegador"]
+    subgraph NUCLEO["Núcleo operacional local (proposto)"]
+        APP["Django: monólito modular"] --> BANCO[("PostgreSQL")]
+    end
+    NAVEGADOR --> APP
+```
+
+Diagramas e detalhes:
+[Arquitetura do Armazena](docs/architecture/architecture-overview.md).
+
 | Situação | Itens |
 | --- | --- |
 | Em uso | Python 3.14, Django 5.2, PostgreSQL 18, Docker Compose (desenvolvimento) |

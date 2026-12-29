@@ -21,6 +21,10 @@ Algumas decisões permanecem sujeitas a protótipos e testes.
 - [Metodologia de desenvolvimento](overview/development-methodology.md)
 - [Privacidade, segurança e publicação](overview/privacy-and-publication.md)
 
+### Arquitetura
+
+- [Arquitetura do Armazena — visão conceitual e diagramas](architecture/architecture-overview.md)
+
 ### Engenharia
 
 - [M03 — Fundação Técnica: implementação, testes e aprendizados](engineering/m03-fundacao-tecnica.md)
@@ -42,7 +46,6 @@ Algumas decisões permanecem sujeitas a protótipos e testes.
 
 Ainda não disponível:
 
-- Representações públicas simplificadas da arquitetura.
 - Registros de decisões arquiteturais (ADRs) revisados para publicação.
 - Capturas de tela e demonstrações com dados fictícios.
 
