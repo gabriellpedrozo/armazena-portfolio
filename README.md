@@ -1,5 +1,3 @@
-
-
 # Armazena
 
 ### Sistema Integrado de Gestão Comercial
@@ -7,139 +5,140 @@
 > Seu comércio, sob controle.
 
 ![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-blue)
-![Tipo](https://img.shields.io/badge/Projeto-Engenharia%20de%20Software-blue)
+![Marco atual](https://img.shields.io/badge/Marco%20atual-M03-blue)
 
-## Sobre o projeto
+O Armazena é um sistema de gestão comercial em desenvolvimento
+para pequenos estabelecimentos. Busca substituir controles
+dispersos ou manuais pela centralização de estoque, vendas e
+informações administrativas, com o objetivo de manter as
+operações essenciais disponíveis durante interrupções da
+internet. Esse funcionamento ainda não foi validado.
 
-O Armazena é um projeto de engenharia de software voltado
-à digitalização e automação das operações de pequenos
-estabelecimentos comerciais.
+Parte de necessidades reais e tem objetivos comerciais,
+educacionais e profissionais.
 
-O projeto surgiu a partir da identificação de necessidades
-reais do comércio e busca desenvolver uma solução
-personalizada, segura e de fácil utilização.
-
-Além de atender a uma necessidade comercial, o Armazena
-representa uma oportunidade de aplicação prática dos
-conhecimentos adquiridos no curso de Sistemas de Informação.
+Este repositório é o portfólio público do projeto: reúne
+documentação, decisões técnicas e registros de evolução.
+O código-fonte é mantido em um repositório privado.
 
 ## Status atual
 
-**Em desenvolvimento — fundação técnica concluída.**
+**Dezembro de 2026 — arquitetura e prototipação (M03) em andamento.**
 
-Início: 08 de dezembro de 2026.
+A fundação técnica inicial foi entregue em 23/12/2026.
+As funcionalidades comerciais ainda não foram implementadas,
+e o sistema não está pronto para produção.
 
-O projeto concluiu as etapas iniciais de requisitos,
-arquitetura e fundação técnica. A aplicação já possui
-ambiente Django/PostgreSQL, autenticação básica,
-testes automatizados e integração contínua.
+## Problema e proposta
 
-As funcionalidades comerciais ainda serão desenvolvidas.
+Controles manuais podem dificultar o acompanhamento de produtos,
+vendas, estoque e informações administrativas. O Armazena busca
+centralizar essas operações em uma solução de fácil utilização,
+adequada ao contexto do pequeno comércio.
 
-**[Conheça os resultados técnicos do M03](docs/engineering/m03-fundacao-tecnica.md)**
+O principal requisito arquitetural é a continuidade operacional:
+as operações essenciais deverão funcionar em um **núcleo local**,
+sem depender de conexão externa com a internet. Esse é um
+objetivo de projeto, **ainda sujeito a testes**.
 
-## Objetivos do sistema
+## O que já foi desenvolvido
 
-- Organizar e centralizar informações comerciais.
-- Facilitar a gestão de produtos e estoque.
-- Automatizar registros de vendas.
-- Auxiliar no gerenciamento de clientes.
-- Apoiar o controle administrativo e financeiro.
-- Priorizar segurança e facilidade de utilização.
+- Fundação Django integrada ao PostgreSQL.
+- Modelo personalizado de usuário e autenticação administrativa inicial.
+- Estrutura inicial de grupos e permissões.
+- Configurações separadas por ambiente.
+- Ambiente de desenvolvimento com Docker Compose.
+- Quatro testes automatizados iniciais.
+- Integração contínua com GitHub Actions, Ruff e pip-audit.
+- Validação inicial de persistência e teste manual básico
+  de backup e restauração.
+
+Detalhes, resultados e limitações:
+[M03 — Fundação Técnica](docs/engineering/m03-fundacao-tecnica.md).
+
+## Arquitetura e tecnologias
+
+| Situação | Itens |
+| --- | --- |
+| Em uso | Python 3.14, Django 5.2, PostgreSQL 18, Docker Compose (desenvolvimento) |
+| Qualidade e versionamento | Testes do Django, Ruff, pip-audit, Git, GitHub Actions |
+| Direção arquitetural | Monólito modular, Django Templates, Bootstrap, JavaScript simples, núcleo operacional local |
+| Em avaliação | HTMX, Docker em produção, acesso remoto por solução privada |
+
+A infraestrutura de produção ainda será definida e validada.
+O raciocínio por trás das escolhas está em
+[Decisões tecnológicas e direção arquitetural](docs/engineering/decisoes-tecnologicas.md).
+
+## Funcionalidades planejadas
+
+- Cadastro de produtos e gerenciamento de preços.
+- Controle de estoque e validade por lote.
+- Frente de caixa e registro de vendas.
+- Clientes e controle de fiados.
+- Fornecedores e despesas.
+- Relatórios gerenciais.
+- Usuários e permissões operacionais.
+- Backups e recuperação de dados.
 
 ## Roadmap
 
 | Marco | Etapa | Situação |
 | --- | --- | --- |
-| M01 | Organização e planejamento inicial | Concluído |
-| M02 | Engenharia de requisitos | Documentação inicial concluída; validação final com cliente pendente |
-| M03 | Fundação técnica | Concluído |
-| Próxima etapa | Preparação para desenvolvimento assistido por IA | A iniciar |
+| M01 | Fundação do projeto | Concluído |
+| M02 | Engenharia de requisitos | Concluído internamente; validações comerciais pendentes |
+| M03 | Arquitetura e prototipação | Em andamento; fundação técnica inicial entregue |
 | M04 | Primeiro módulo comercial | Planejamento pendente |
 | Futuro | Integrações, testes operacionais e implantação | Planejado |
 
-## Tecnologias
+Os próximos passos são o refinamento da arquitetura, a
+prototipação e o planejamento dos primeiros módulos comerciais.
 
-| Área | Tecnologias |
-| --- | --- |
-| Backend | Python, Django |
-| Banco de dados | PostgreSQL |
-| Ambiente | Docker Compose |
-| Qualidade | Ruff, testes Django, pip-audit |
-| Versionamento e CI | Git, GitHub, GitHub Actions |
+## Segurança e qualidade
 
-A interface comercial e a infraestrutura de produção
-serão desenvolvidas e validadas progressivamente.
+Desde a fundação, o projeto adota hash de senhas pelos mecanismos
+do Django, exclusão de arquivos sensíveis do versionamento,
+proteção do contexto de build Docker e verificação automatizada
+de dependências. O trabalho técnico passa por branch específica,
+Pull Request e verificações automatizadas antes da integração.
+As verificações com GitHub Actions, Ruff e pip-audit pertencem
+ao desenvolvimento da aplicação, mantida em repositório privado.
 
-## Objetivos de aprendizado
+Essas medidas são iniciais. Backups automatizados, configurações
+de produção, acesso remoto e testes completos de segurança,
+recuperação e continuidade ainda são atividades futuras.
 
-O projeto busca desenvolver competências práticas em:
+## Documentação
 
-- Engenharia de requisitos.
-- Arquitetura de software.
-- Desenvolvimento de aplicações.
-- Modelagem de bancos de dados.
-- Segurança da informação.
-- Testes e qualidade de software.
-- Git e GitHub.
-- Documentação técnica.
-- Implantação e manutenção de sistemas.
-- Relacionamento com clientes.
+- [Índice da documentação](docs/README.md)
+- [Visão geral do projeto](docs/overview/project-overview.md)
+- [Metodologia de desenvolvimento](docs/overview/development-methodology.md)
+- [Diário de desenvolvimento](docs/development-log/README.md)
 
-## Utilização responsável de inteligência artificial
+## Desenvolvimento assistido por IA
 
-Ferramentas de inteligência artificial poderão ser utilizadas
-como apoio ao aprendizado, planejamento, desenvolvimento,
-documentação e revisão técnica.
+Ferramentas de inteligência artificial são utilizadas como apoio
+ao planejamento, aprendizado, elaboração de código, documentação
+e revisão. Sugestões não são consideradas corretas
+automaticamente: a análise, a validação e a decisão de integrar
+permanecem sob responsabilidade do desenvolvedor.
 
-O objetivo é compreender as soluções utilizadas, avaliar
-alternativas, identificar riscos e validar os resultados,
-mantendo a participação ativa do desenvolvedor.
+## Confidencialidade e propriedade intelectual
 
-## Sobre este repositório
-
-Este repositório tem finalidade documental e profissional.
-
-Ao longo do projeto, serão publicados:
-
-- Registros de evolução do desenvolvimento.
-- Decisões técnicas revisadas.
-- Diagramas e documentação pública.
-- Conhecimentos adquiridos.
-- Dificuldades encontradas e soluções.
-- Demonstrações com dados fictícios.
-
-O código-fonte completo é mantido separadamente em um
-repositório privado.
-
-Acesse a [documentação do projeto](docs/README.md)
-para acompanhar sua organização e evolução.
-
-Acompanhe também o
-[diário de desenvolvimento](docs/development-log/README.md)
-para conhecer a evolução técnica do projeto.
-
-## Privacidade e confidencialidade
-
-Nenhum dado pessoal, financeiro ou comercial confidencial
-do cliente será divulgado neste repositório.
-
-As demonstrações públicas utilizarão exclusivamente
-dados fictícios.
-
-Para mais informações, consulte as
+A identidade do cliente e dados pessoais, comerciais ou
+financeiros não são divulgados. Demonstrações públicas usarão
+exclusivamente dados fictícios. Consulte as
 [diretrizes de privacidade e publicação](docs/overview/privacy-and-publication.md).
+
+Armazena — 2026. A disponibilização pública desta documentação
+não representa a concessão de uma licença aberta sobre o software.
 
 ## Desenvolvedor
 
-**Gabriel Pedrozo Ribeiro**
+**Gabriel Pedrozo Ribeiro** — estudante de Sistemas de Informação
+na Universidade Federal de Lavras (UFLA).
 
-Estudante de Sistemas de Informação
-Universidade Federal de Lavras — UFLA
-
-## Direitos autorais
-
-Armazena — 2026.
-
-A disponibilização pública desta documentação não representa
-a concessão de uma licença aberta sobre o software.
+No Armazena, participa do levantamento de requisitos, das
+decisões de arquitetura, da execução e validação do trabalho
+técnico, do versionamento e da documentação. O projeto é também
+um espaço de aprendizado prático em engenharia de software e
+relacionamento com clientes.

@@ -10,7 +10,7 @@
 | Início | 08/12/2026 |
 | Desenvolvedor | Gabriel Pedrozo Ribeiro |
 | Formação | Sistemas de Informação — UFLA |
-| Etapa atual | Planejamento e documentação |
+| Etapa atual | M03 — Arquitetura e prototipação (em andamento) |
 
 ## Contexto
 
@@ -83,6 +83,17 @@ foram estabelecidos:
 Essas atividades representam a preparação
 do projeto, não a implementação do sistema.
 
+## Fundação técnica
+
+Em 23/12/2026, foi entregue a fundação técnica
+inicial: Django com PostgreSQL, modelo personalizado
+de usuário, autenticação administrativa, quatro testes
+automatizados, ambiente com Docker Compose e
+integração contínua com Ruff e pip-audit.
+
+Detalhes em
+[M03 — Fundação Técnica](../engineering/m03-fundacao-tecnica.md).
+
 ## Desenvolvimento profissional
 
 O Armazena também constitui uma experiência
@@ -98,8 +109,8 @@ desenvolver, testar, proteger e manter a solução.
 ## Utilização de inteligência artificial
 
 Ferramentas de inteligência artificial são
-utilizadas como apoio à orientação técnica
-e à elaboração e revisão da documentação inicial.
+utilizadas como apoio ao planejamento, aprendizado,
+elaboração de código, documentação e revisão.
 
 As sugestões são submetidas à avaliação do
 desenvolvedor, responsável pela execução das
@@ -118,11 +129,18 @@ Consulte as
 
 ## Situação atual
 
-O projeto encontra-se em fase de planejamento
-e documentação.
+O projeto está no M03, em arquitetura e prototipação.
+Os requisitos foram concluídos internamente, com
+validações comerciais pendentes.
 
-As tecnologias de implementação ainda serão
-definidas após a análise dos requisitos.
+A base tecnológica está definida: Python, Django
+e PostgreSQL, em um monólito modular. Itens como
+HTMX e a infraestrutura de produção seguem em
+avaliação. Consulte as
+[decisões tecnológicas](../engineering/decisoes-tecnologicas.md).
+
+As funcionalidades comerciais ainda não foram
+implementadas.
 
 ---
 

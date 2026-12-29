@@ -29,6 +29,8 @@ Este documento registra a **direção tecnológica inicial** do projeto.
 
 Ele não representa um sistema já concluído, uma infraestrutura já validada ou resultados de testes que ainda não foram executados.
 
+> **Nota de contexto:** algumas decisões descritas como pendentes evoluíram depois deste registro, como o modelo personalizado de usuário e os primeiros testes de persistência e restauração. A situação após a entrega inicial da fundação está em [M03 — Fundação Técnica](m03-fundacao-tecnica.md).
+
 ---
 
 # 1. Como conduzi as decisões
