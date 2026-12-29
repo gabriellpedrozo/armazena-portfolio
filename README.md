@@ -107,6 +107,11 @@ Essas medidas são iniciais. Backups automatizados, configurações
 de produção, acesso remoto e testes completos de segurança,
 recuperação e continuidade ainda são atividades futuras.
 
+**Estudo de caso:**
+[Docker Security Hardening](docs/security/docker-hardening.md) —
+restrições aplicadas ao ambiente de desenvolvimento em
+29/12/2026, com trade-offs, validações e limitações.
+
 ## Documentação
 
 - [Índice da documentação](docs/README.md)
