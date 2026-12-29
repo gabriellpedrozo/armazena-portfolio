@@ -9,10 +9,12 @@ documentação contínua e controle de qualidade.
 
 ## Engenharia de requisitos
 
-As necessidades identificadas serão registradas
-e transformadas em requisitos verificáveis.
+O levantamento e a documentação inicial dos requisitos
+foram realizados internamente. Determinadas validações
+comerciais permanecem pendentes.
 
-O processo prevê a documentação de:
+As necessidades identificadas são transformadas em
+requisitos verificáveis. O processo prevê a documentação de:
 
 - Requisitos funcionais.
 - Requisitos não funcionais.
@@ -53,11 +55,20 @@ O fluxo adotado inclui:
 - Commits com mensagens descritivas.
 - Pull requests.
 - Autorrevisão das alterações.
+- Verificações automatizadas da aplicação com GitHub Actions.
 - Integração à branch principal.
 
 ## Qualidade de software
 
-Os testes serão planejados e documentados
+A fundação técnica já conta com quatro testes
+automatizados, análise estática e verificação de
+formatação com Ruff, auditoria de dependências com
+pip-audit e integração contínua. Essa integração
+pertence ao desenvolvimento da aplicação, em
+repositório privado. Consulte os
+[resultados e limitações](../engineering/m03-fundacao-tecnica.md).
+
+Os demais testes serão planejados e documentados
 conforme a evolução dos requisitos
 e das funcionalidades.
 
@@ -91,8 +102,10 @@ O desenvolvedor participa da organização,
 execução, revisão e validação das atividades.
 
 Ferramentas de inteligência artificial são
-utilizadas como apoio à orientação técnica
-e à elaboração da documentação.
+utilizadas como apoio ao planejamento, aprendizado,
+elaboração de código, documentação e revisão.
+As sugestões passam por análise e validação antes
+de serem integradas.
 
 O objetivo é desenvolver autonomia técnica
 e capacidade de manutenção da solução.
@@ -102,6 +115,10 @@ e capacidade de manutenção da solução.
 A estrutura documental, o fluxo de versionamento
 e os modelos internos de documentação foram
 estabelecidos na fase inicial do projeto.
+
+Em dezembro de 2026, o projeto está no M03
+(arquitetura e prototipação), com a fundação
+técnica inicial entregue.
 
 A aplicação dos modelos acompanhará
 o desenvolvimento das funcionalidades.

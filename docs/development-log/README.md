@@ -10,6 +10,12 @@ durante o desenvolvimento do Armazena.
 | Data | Registro |
 |---|---|
 | 08/12/2026 | [Dia 01 — Fundação do projeto](2026-12-08-day-01.md) |
+| 09/12 a 18/12/2026 | [Organização, requisitos e decisões tecnológicas](2026-12-09-to-2026-12-18-engineering-progress.md) |
+| 23/12/2026 | [Fundação técnica, testes e integração contínua](2026-12-23.md) |
+
+Cada registro descreve a situação na data em que foi escrito.
+Os resultados da fundação técnica estão detalhados em
+[M03 — Fundação Técnica](../engineering/m03-fundacao-tecnica.md).
 
 ## Diretrizes
 
@@ -25,7 +31,3 @@ com funcionalidades já implementadas.
 
 Para mais informações, consulte as
 [diretrizes de privacidade e publicação](../overview/privacy-and-publication.md).
-
-## Fundação técnica — M03
-
-- [23/12/2026 — Fundação técnica, testes e integração contínua](2026-12-23.md)

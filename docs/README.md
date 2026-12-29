@@ -1,126 +1,53 @@
 # Documentação pública — Armazena
 
-## Objetivo
+Documentação da evolução técnica do Armazena: planejamento,
+decisões, implementação, testes e aprendizados.
 
-Apresentar a evolução técnica e profissional
-do projeto Armazena, documentando o processo
-de engenharia de software, as decisões tomadas,
-os conhecimentos adquiridos e o desenvolvimento
-progressivo do sistema.
+[← Voltar à apresentação do projeto](../README.md)
 
-A documentação pública busca demonstrar não apenas
-os resultados do projeto, mas também o raciocínio
-utilizado durante planejamento, análise, arquitetura,
-testes e implementação.
+## Situação atual
 
-## Estrutura
+**Dezembro de 2026 — arquitetura e prototipação (M03) em andamento.**
 
-| Diretório | Finalidade |
-|---|---|
-| `overview/` | Visão geral, metodologia e diretrizes do projeto |
-| `architecture/` | Arquitetura simplificada e representações públicas |
-| `decisions/` | Decisões técnicas revisadas |
-| `engenharia/` | Análises e decisões de engenharia apresentadas para portfólio |
-| `learning/` | Conhecimentos adquiridos durante o desenvolvimento |
-| `development-log/` | Registros cronológicos de evolução |
-
-## Recursos visuais
-
-Os recursos visuais serão adicionados
-progressivamente ao diretório `assets/`,
-sempre utilizando informações adequadas
-para publicação.
-
-| Diretório | Finalidade |
-|---|---|
-| `assets/branding/` | Identidade visual |
-| `assets/diagrams/` | Diagramas públicos |
-| `assets/screenshots/` | Capturas utilizando dados fictícios |
-| `assets/demos/` | Demonstrações públicas do sistema |
-
-## Diretrizes de publicação
-
-A documentação pública segue alguns princípios:
-
-- apresentar somente informações verificáveis;
-- diferenciar planejamento de implementação;
-- diferenciar hipóteses de decisões consolidadas;
-- documentar decisões técnicas e seus motivos;
-- registrar dificuldades e aprendizados relevantes;
-- utilizar exclusivamente dados fictícios em demonstrações;
-- preservar informações confidenciais e comerciais;
-- não divulgar detalhes de infraestrutura que possam gerar riscos;
-- demonstrar de forma transparente a utilização de inteligência artificial;
-- preservar a participação e a responsabilidade do desenvolvedor nas decisões.
+A fundação técnica inicial foi entregue em 23/12/2026.
+As funcionalidades comerciais ainda não foram implementadas.
+Algumas decisões permanecem sujeitas a protótipos e testes.
 
 ## Documentos disponíveis
 
 ### Projeto
 
 - [Visão geral do projeto](overview/project-overview.md)
-- [Privacidade, segurança e publicação](overview/privacy-and-publication.md)
 - [Metodologia de desenvolvimento](overview/development-methodology.md)
+- [Privacidade, segurança e publicação](overview/privacy-and-publication.md)
 
 ### Engenharia
 
-- [Decisões tecnológicas e direção arquitetural](engenharia/decisoes-tecnologicas.md)
+- [M03 — Fundação Técnica: implementação, testes e aprendizados](engineering/m03-fundacao-tecnica.md)
+- [Decisões tecnológicas e direção arquitetural](engineering/decisoes-tecnologicas.md) (registro da direção inicial)
 
 ### Evolução
 
-- [Registros de desenvolvimento](development-log/README.md)
+- [Índice do diário de desenvolvimento](development-log/README.md)
+- [08/12/2026 — Fundação do projeto](development-log/2026-12-08-day-01.md)
+- [09/12 a 18/12/2026 — Organização, requisitos e decisões tecnológicas](development-log/2026-12-09-to-2026-12-18-engineering-progress.md)
+- [23/12/2026 — Fundação técnica, testes e integração contínua](development-log/2026-12-23.md)
 
-## Situação atual
+## Conteúdo planejado
 
-O projeto concluiu sua fundação técnica inicial e
-avança para o desenvolvimento funcional incremental.
+Ainda não disponível:
 
-Já foram estabelecidas direções tecnológicas iniciais,
-incluindo arquitetura, backend, banco de dados,
-interface e princípios de infraestrutura.
+- Representações públicas simplificadas da arquitetura.
+- Registros de decisões arquiteturais (ADRs) revisados para publicação.
+- Capturas de tela e demonstrações com dados fictícios.
 
-Essas definições não significam que toda a solução
-já esteja implementada ou validada.
+## Princípios de publicação
 
-Algumas decisões permanecem sujeitas a protótipos,
-testes e revisão conforme o projeto evoluir.
+- Apresentar somente informações verificáveis.
+- Diferenciar planejamento de implementação e hipóteses de decisões.
+- Utilizar exclusivamente dados fictícios em demonstrações.
+- Não divulgar informações confidenciais nem detalhes de
+  infraestrutura que possam gerar riscos.
 
-A implementação das funcionalidades comerciais
-será documentada progressivamente e somente será
-apresentada como concluída após sua efetiva
-implementação e validação.
-
-## Desenvolvimento e aprendizado
-
-O Armazena também é utilizado como projeto
-de desenvolvimento profissional.
-
-Além da implementação do sistema, são documentados:
-
-- decisões arquiteturais;
-- análise de alternativas;
-- uso de Git e GitHub;
-- organização do projeto;
-- segurança;
-- testes;
-- dificuldades encontradas;
-- correções realizadas;
-- conhecimentos adquiridos.
-
-Ferramentas de inteligência artificial são utilizadas
-como apoio à análise, implementação, revisão
-e documentação.
-
-As decisões técnicas, revisões, testes e validações
-permanecem sob responsabilidade do desenvolvedor.
-
-## Desenvolvedor
-
-Gabriel Pedrozo Ribeiro
-
-Sistemas de Informação — UFLA.
-## Fundação técnica
-
-- [M03 — Fundação Técnica: implementação, testes e aprendizados](engineering/m03-fundacao-tecnica.md)
-
-A fundação inicial foi concluída em dezembro de 2026.
-As funcionalidades comerciais continuam em desenvolvimento.
+As regras completas estão em
+[Privacidade, segurança e publicação](overview/privacy-and-publication.md).

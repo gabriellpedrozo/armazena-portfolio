@@ -25,8 +25,8 @@ Não serão divulgados:
   a segurança do sistema.
 - Informações sobre vulnerabilidades não corrigidas.
 
-A identidade de clientes somente será divulgada
-mediante autorização específica.
+A identidade do cliente não será divulgada
+neste portfólio.
 
 ## Demonstrações
 
@@ -58,9 +58,9 @@ divulgados quando houver evidências verificáveis.
 
 ## Utilização responsável de inteligência artificial
 
-Ferramentas de inteligência artificial poderão
-ser utilizadas como apoio ao aprendizado,
-planejamento e desenvolvimento.
+Ferramentas de inteligência artificial são
+utilizadas como apoio ao aprendizado, planejamento,
+desenvolvimento, documentação e revisão.
 
 O desenvolvedor permanece responsável pela
 compreensão das soluções, decisões técnicas,
@@ -71,7 +71,8 @@ revisões e validação dos resultados.
 A segurança, a privacidade, a qualidade de software
 e a documentação contínua são diretrizes do projeto.
 
-Os mecanismos técnicos serão definidos, implementados
+Os primeiros mecanismos técnicos foram implementados
+na fundação do projeto. Os demais serão definidos
 e avaliados conforme a evolução do sistema.
 
 ---

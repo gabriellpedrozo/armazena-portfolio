@@ -1,8 +1,12 @@
-# M03 — Fundação Técnica
+# M03 — Entrega inicial da fundação técnica
 
 **Projeto:** Armazena — Sistema Integrado de Gestão Comercial
-**Conclusão:** 23/12/2026
-**Situação:** Concluído e integrado à branch principal
+**Conclusão da entrega inicial:** 23/12/2026
+**Situação:** Fundação técnica inicial concluída e integrada à branch principal
+
+> A conclusão registrada aqui corresponde à entrega inicial da
+> fundação técnica dentro do M03. O marco segue em andamento,
+> com as atividades de arquitetura e prototipação.
 
 ## Contexto
 
@@ -129,11 +133,11 @@ pelo desenvolvedor.
 
 ## Resultado
 
-O M03 estabeleceu a fundação inicial do Armazena,
+Esta entrega do M03 estabeleceu a fundação inicial do Armazena,
 com ambiente funcional, autenticação básica,
 testes automatizados e integração contínua.
 
-**Próxima etapa:** preparação do fluxo de desenvolvimento
+**Próximas atividades previstas na época da entrega:** preparação do fluxo de desenvolvimento
 assistido por IA e implementação incremental dos
 primeiros módulos comerciais.
 
