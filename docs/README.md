@@ -26,12 +26,17 @@ Algumas decisões permanecem sujeitas a protótipos e testes.
 - [M03 — Fundação Técnica: implementação, testes e aprendizados](engineering/m03-fundacao-tecnica.md)
 - [Decisões tecnológicas e direção arquitetural](engineering/decisoes-tecnologicas.md) (registro da direção inicial)
 
+### Segurança da Informação
+
+- [Docker Security Hardening — estudo de caso do ambiente de desenvolvimento](security/docker-hardening.md)
+
 ### Evolução
 
 - [Índice do diário de desenvolvimento](development-log/README.md)
 - [08/12/2026 — Fundação do projeto](development-log/2026-12-08-day-01.md)
 - [09/12 a 18/12/2026 — Organização, requisitos e decisões tecnológicas](development-log/2026-12-09-to-2026-12-18-engineering-progress.md)
 - [23/12/2026 — Fundação técnica, testes e integração contínua](development-log/2026-12-23.md)
+- [29/12/2026 — Segurança do ambiente Docker](development-log/2026-12-29.md)
 
 ## Conteúdo planejado
 
