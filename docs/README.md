@@ -27,6 +27,8 @@ Algumas decisões permanecem sujeitas a protótipos e testes.
 
 ### Engenharia
 
+- [Engenharia de requisitos — processo e exemplos ilustrativos](engineering/requirements-overview.md)
+- [Estratégia de testes — realizados e planejados](engineering/testing-strategy.md)
 - [M03 — Fundação Técnica: implementação, testes e aprendizados](engineering/m03-fundacao-tecnica.md)
 - [Decisões tecnológicas e direção arquitetural](engineering/decisoes-tecnologicas.md) (registro da direção inicial)
 

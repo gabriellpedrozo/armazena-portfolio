@@ -132,6 +132,8 @@ restrições aplicadas ao ambiente de desenvolvimento em
 - [Índice da documentação](docs/README.md)
 - [Visão geral do projeto](docs/overview/project-overview.md)
 - [Metodologia de desenvolvimento](docs/overview/development-methodology.md)
+- [Engenharia de requisitos](docs/engineering/requirements-overview.md)
+- [Estratégia de testes](docs/engineering/testing-strategy.md)
 - [Diário de desenvolvimento](docs/development-log/README.md)
 
 ## Desenvolvimento assistido por IA
