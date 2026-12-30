@@ -1,11 +1,25 @@
+<div align="center">
+
 # Armazena
 
-### Sistema Integrado de Gestão Comercial
+**Sistema Integrado de Gestão Comercial**
 
-> Seu comércio, sob controle.
+*Seu comércio, sob controle.*
 
-![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-blue)
-![Marco atual](https://img.shields.io/badge/Marco%20atual-M03-blue)
+![Marco atual: M03 em andamento](https://img.shields.io/badge/M03-em%20andamento-blue?style=flat-square)
+![Python 3.14](https://img.shields.io/badge/Python-3.14-555?style=flat-square&logo=python&logoColor=white)
+![Django 5.2](https://img.shields.io/badge/Django-5.2-555?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL 18](https://img.shields.io/badge/PostgreSQL-18-555?style=flat-square&logo=postgresql&logoColor=white)
+![Docker no ambiente de desenvolvimento](https://img.shields.io/badge/Docker-desenvolvimento-555?style=flat-square&logo=docker&logoColor=white)
+
+[Arquitetura](docs/architecture/architecture-overview.md) ·
+[Docker Security Hardening](docs/security/docker-hardening.md) ·
+[Engenharia de requisitos](docs/engineering/requirements-overview.md) ·
+[Estratégia de testes](docs/engineering/testing-strategy.md)
+
+</div>
+
+---
 
 O Armazena é um sistema de gestão comercial em desenvolvimento
 para pequenos estabelecimentos. Busca substituir controles
@@ -23,11 +37,11 @@ O código-fonte é mantido em um repositório privado.
 
 ## Status atual
 
-**Dezembro de 2026 — arquitetura e prototipação (M03) em andamento.**
-
-A fundação técnica inicial foi entregue em 23/12/2026.
-As funcionalidades comerciais ainda não foram implementadas,
-e o sistema não está pronto para produção.
+> **Dezembro de 2026 — arquitetura e prototipação (M03) em andamento.**
+>
+> A fundação técnica inicial foi entregue em 23/12/2026.
+> As funcionalidades comerciais ainda não foram implementadas,
+> e o sistema não está pronto para produção.
 
 ## Problema e proposta
 
